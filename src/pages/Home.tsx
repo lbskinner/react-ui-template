@@ -1,4 +1,4 @@
-import { Button } from '../components/Button'
+import { Button } from '../components/Button';
 
 export function Home() {
   return (
@@ -7,5 +7,5 @@ export function Home() {
       <p>Welcome to the UI template.</p>
       <Button onClick={() => window.alert('Clicked!')}>Click me</Button>
     </div>
-  )
+  );
 }

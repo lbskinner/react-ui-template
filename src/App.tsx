@@ -1,7 +1,7 @@
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
-import { PageLayout } from './layouts/PageLayout'
-import { Home } from './pages/Home'
-import { About } from './pages/About'
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { PageLayout } from './layouts/PageLayout';
+import { Home } from './pages/Home';
+import { About } from './pages/About';
 
 function App() {
   return (
@@ -14,7 +14,7 @@ function App() {
         </Route>
       </Routes>
     </BrowserRouter>
-  )
+  );
 }
 
-export default App
+export default App;

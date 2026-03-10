@@ -1,4 +1,4 @@
-import { Outlet, Link } from 'react-router-dom'
+import { Outlet, Link } from 'react-router-dom';
 
 export function PageLayout() {
   return (
@@ -13,5 +13,5 @@ export function PageLayout() {
         <Outlet />
       </main>
     </div>
-  )
+  );
 }

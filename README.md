@@ -16,17 +16,17 @@ Optional: copy `.env.example` to `.env` and set any `VITE_*` variables you need.
 
 ## Scripts
 
-| Script         | Description                    |
-|----------------|--------------------------------|
-| `npm run dev`  | Start dev server               |
-| `npm run build`| Type-check and build for prod  |
-| `npm run preview` | Preview production build   |
-| `npm run lint` | Run ESLint                     |
-| `npm run lint:fix` | ESLint with auto-fix       |
-| `npm run format` | Format with Prettier         |
-| `npm run format:check` | Check formatting only    |
-| `npm run test` | Run Vitest (watch)             |
-| `npm run test:run` | Run Vitest once (e.g. CI)  |
+| Script                 | Description                   |
+| ---------------------- | ----------------------------- |
+| `npm run dev`          | Start dev server              |
+| `npm run build`        | Type-check and build for prod |
+| `npm run preview`      | Preview production build      |
+| `npm run lint`         | Run ESLint                    |
+| `npm run lint:fix`     | ESLint with auto-fix          |
+| `npm run format`       | Format with Prettier          |
+| `npm run format:check` | Check formatting only         |
+| `npm run test`         | Run Vitest (watch)            |
+| `npm run test:run`     | Run Vitest once (e.g. CI)     |
 
 ## Format on save
 
